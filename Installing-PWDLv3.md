@@ -55,8 +55,18 @@ pwdl --verbose
 
 
 
+## Linux 
+
+Make sure you have `python3 >= 3.8` and `git` installed.
+
+```
+git clone https://github.com/shubhamakshit/pwdlv3.git
+cd pwdlv3
+chmod +x ./setup.sh
+./setup.sh -f # -f means ffmpeg ; (ffmpeg binary in PATH is given preference)
+source ~/.bashrc
 
 
-
+```
 
 
