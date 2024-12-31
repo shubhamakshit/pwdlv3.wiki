@@ -39,7 +39,7 @@ git clone https://github.com/shubhamakshit/pwdlv3.git
 Note : If you want to do this without admin. Serach the internet on how to `add a folder to PATH Windows`. 
 [Tutorial](https://stackoverflow.com/questions/44272416/how-to-add-a-folder-to-path-environment-variable-in-windows-10-with-screensho)
 
-Value: %USERPROFILE%\Documents\pwdlv3
+Value: `%USERPROFILE%\Documents\pwdlv3`
 
 ### 3. Running PWDLv3
 
