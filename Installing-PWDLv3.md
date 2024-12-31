@@ -7,23 +7,25 @@
 | x86  | ✅️ |
 | arm64 | ❌️ |
 
-### STEP 1: Installing `git`, `ffmpeg` & `python` via `choco` 
+### 1. Installing `git`, `ffmpeg` & `python` via `choco` 
 
 You can install these tools seperately.
 
-1. Installing chocolatey (Run this command in Powershell as *Admin*)
+1.1. Installing chocolatey (Run this command in Powershell as *Admin*)
 
 ```
 Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://community.chocolatey.org/install.ps1'))
 ```
 
-1.1. Installing `git`, `ffmpeg` & `python` (Powershell/CMD as *Admin*)
+1.2. Installing `git`, `ffmpeg` & `python` (Powershell/CMD as *Admin*)
 
 ```
 choco install ffmpeg git.install python -y
 ```
 
-2. Installing PWDLv3
+
+
+### 2. Installing PWDLv3
 
 2.1 Run these commands in CMD (Admin Recommended)
 
@@ -39,7 +41,7 @@ Note : If you want to do this without admin. Serach the internet on how to `add 
 
 Value: %USERPROFILE%\Documents\pwdlv3
 
-3. Running PWDLv3
+### 3. Running PWDLv3
 
 3.1 The first run : RUN THIS COMMAND IN A *NEW CMD* or POWERSHELL WINDOW
 
